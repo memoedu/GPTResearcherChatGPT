@@ -7,7 +7,7 @@ from mcp_state import CONTENT_FIELDS, CONSTRUCTOR_FIELDS, DurableResearchers, Js
 
 class ResearchStateTests(unittest.TestCase):
     def setUp(self):
-        self.temp = tempfile.TemporaryDirectory(prefix='gptr-state-', dir='D:/Caches/GPTResearcher/tmp')
+        self.temp = tempfile.TemporaryDirectory(prefix='gptr-state-', dir=None)
         self.addCleanup(self.temp.cleanup)
         self.path = Path(self.temp.name) / 'state.sqlite3'
 
